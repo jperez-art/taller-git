@@ -18,11 +18,11 @@ if (!respuesta) {
 }
 
 if (num1 > num2 && respuesta === "1") {
-  console.log("Caliente");
+  console.log("Correcto");
 } else if (num2 > num1 && respuesta === "2") {
-  console.log("Caliente");
+  console.log("Correcto");
 } else if (num1 === num2) {
   console.log("Son iguales");
 } else {
-  console.log("Frio");
+  console.log("Mal");
 }
